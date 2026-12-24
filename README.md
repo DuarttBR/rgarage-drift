@@ -43,8 +43,10 @@ The player fits a drift kit on a street car, step by step. Three kit levels chan
 
 ## Requirements
 
-- `ox_lib`
-- `oxmysql` (database mode)
+- [`ox_lib`](https://github.com/overextended/ox_lib)
+- [`oxmysql`](https://github.com/overextended/oxmysql) (database mode)
+- **OneSync** enabled on the server
+- **GTA game build 1604 or newer** (`sv_enforceGameBuild`)
 - Your framework, if any
 
 ## Frameworks

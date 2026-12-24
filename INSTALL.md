@@ -9,9 +9,18 @@ Works on **vRP / vRPeX / Creative**, **ESX** and **QBCore**.
 ## 1. Dependencies
 
 - `ox_lib`
+- `oxmysql` (database mode)
 - your framework (`vrp` / `es_extended` / `qb-core`)
 
 Start them **before** `rgarage_drift` in `server.cfg`.
+
+The server also needs **OneSync** enabled and **GTA game build 1604 or newer**:
+
+```cfg
+set sv_enforceGameBuild 1604
+```
+
+A newer build than this one is fine: keep yours.
 
 ## 2. Add to server.cfg
 
