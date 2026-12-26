@@ -2,7 +2,7 @@
 
 Turn a street car into a drift car with a kit, tune it, score your slides and put it back to stock whenever you want.
 
-**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7871093)** · **[💬 Discord](https://discord.gg/WutjUKnpsa)** · **[🌐 Website](https://ryugarage.com)**
+**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7871093)** · **[📺 Video](https://www.youtube.com/watch?v=Wp3VeRDeYHw)** · **[💬 Discord](https://discord.gg/WutjUKnpsa)** · **[🌐 Website](https://ryugarage.com)**
 
 > This repository holds the **documentation only**. The resource itself is delivered
 > through Tebex and the CFX Portal.
@@ -11,6 +11,12 @@ Turn a street car into a drift car with a kit, tune it, score your slides and pu
 
 <p align="center">
   <img src="images/cover.jpg" alt="Drift System" width="900">
+</p>
+
+## Video
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Wp3VeRDeYHw"><img src="images/video.jpg" alt="Watch the Drift System video" width="900"></a>
 </p>
 
 ## What it does
@@ -22,7 +28,7 @@ The player fits a drift kit on a street car, step by step. Three kit levels chan
 ### Kits
 
 - **3 kit levels**: three items with different behaviour
-- **Guided installation**: the player fits the kit step by step
+- **Guided installation**: the player fits the kit step by step, with the item or with `/drift`
 - **Exact restore**: the original handling is saved before the install and comes back on removal
 
 ### Driving
@@ -39,6 +45,20 @@ The player fits a drift kit on a street car, step by step. Three kit levels chan
 
 <p align="center">
   <img src="images/screens.jpg" alt="Drift System screens" width="900">
+</p>
+
+In game, installing the kit, tuning it and the live score:
+
+<p align="center">
+  <img src="images/install.jpg" alt="Guided install" width="900">
+</p>
+
+<p align="center">
+  <img src="images/tune.jpg" alt="Drift Tune panel" width="900">
+</p>
+
+<p align="center">
+  <img src="images/score.jpg" alt="Live score" width="900">
 </p>
 
 ## Requirements
